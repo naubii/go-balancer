@@ -1,6 +1,6 @@
 # go-balancer
 
-[![CI](https://github.com/neubauerlukas207-cell/go-balancer/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/go-balancer/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/go-balancer/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/go-balancer/actions/workflows/ci.yml)
 
 HTTP (L7) reverse proxy a load balancer v Go **jen se standardní knihovnou**. Umí round-robin, least-connections a vážené rozdělování, aktivní health checky s exponenciálním backoffem, **circuit breaker** pro každý backend, opakování idempotentních požadavků na jiném backendu, graceful shutdown a metriky pro Prometheus.
 

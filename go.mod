@@ -1,3 +1,3 @@
-module github.com/neubauerlukas207-cell/go-balancer
+module github.com/naubii/go-balancer
 
 go 1.26

@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/neubauerlukas207-cell/go-balancer/internal/config"
+	"github.com/naubii/go-balancer/internal/config"
 )
 
 // Balancer ties together the pool, the proxy, health checking and metrics.

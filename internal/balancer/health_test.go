@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/neubauerlukas207-cell/go-balancer/internal/config"
+	"github.com/naubii/go-balancer/internal/config"
 )
 
 func TestProbeStateHysteresis(t *testing.T) {

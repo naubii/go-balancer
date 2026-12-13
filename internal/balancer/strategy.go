@@ -5,7 +5,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/neubauerlukas207-cell/go-balancer/internal/config"
+	"github.com/naubii/go-balancer/internal/config"
 )
 
 // Strategy chooses one backend out of the currently available candidates.

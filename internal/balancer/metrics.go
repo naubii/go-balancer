@@ -1,6 +1,6 @@
 package balancer
 
-import "github.com/neubauerlukas207-cell/go-balancer/internal/metrics"
+import "github.com/naubii/go-balancer/internal/metrics"
 
 // Metrics groups everything the balancer exports on /metrics.
 type Metrics struct {

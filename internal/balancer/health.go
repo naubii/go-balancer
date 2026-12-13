@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/neubauerlukas207-cell/go-balancer/internal/config"
+	"github.com/naubii/go-balancer/internal/config"
 )
 
 // HealthChecker actively probes every backend in its own goroutine.
